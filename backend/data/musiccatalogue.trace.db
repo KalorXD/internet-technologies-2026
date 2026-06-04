@@ -1,0 +1,54 @@
+2026-05-28 23:02:55.388499+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Синтаксическая ошибка в выражении SQL "INSERT INTO artist (name, genre, country, formed_year, bio) SELECT * FROM (VALUES ('Radiohead', 'Alternative Rock', 'United Kingdom', 1985, 'British rock band known for experimental and emotionally complex music.'), ('Daft Punk', 'Electronic', 'France', 1993, 'French electronic duo who shaped modern dance and electronic music.'), ('Kendrick Lamar', 'Hip-Hop', 'United States', 2003, 'Pulitzer Prize-winning rapper from Compton, California.'), ('Portishead', 'Trip-Hop', 'United Kingdom', 1991, 'Pioneers of the trip-hop genre, known for haunting atmospheres.'), ('Tame Impala', 'Psychedelic Rock', 'Australia', 2007, 'Kevin Parker''s psychedelic project blending rock with electronic textures.')[*]"; ожидалось ",, INTERSECT, UNION, EXCEPT, ORDER BY, OFFSET, FETCH, FOR, )"
+Syntax error in SQL statement "INSERT INTO artist (name, genre, country, formed_year, bio) SELECT * FROM (VALUES ('Radiohead', 'Alternative Rock', 'United Kingdom', 1985, 'British rock band known for experimental and emotionally complex music.'), ('Daft Punk', 'Electronic', 'France', 1993, 'French electronic duo who shaped modern dance and electronic music.'), ('Kendrick Lamar', 'Hip-Hop', 'United States', 2003, 'Pulitzer Prize-winning rapper from Compton, California.'), ('Portishead', 'Trip-Hop', 'United Kingdom', 1991, 'Pioneers of the trip-hop genre, known for haunting atmospheres.'), ('Tame Impala', 'Psychedelic Rock', 'Australia', 2007, 'Kevin Parker''s psychedelic project blending rock with electronic textures.')[*]"; expected ",, INTERSECT, UNION, EXCEPT, ORDER BY, OFFSET, FETCH, FOR, )"; SQL statement:
+INSERT INTO artist (name, genre, country, formed_year, bio) SELECT * FROM (VALUES ('Radiohead', 'Alternative Rock', 'United Kingdom', 1985, 'British rock band known for experimental and emotionally complex music.'), ('Daft Punk', 'Electronic', 'France', 1993, 'French electronic duo who shaped modern dance and electronic music.'), ('Kendrick Lamar', 'Hip-Hop', 'United States', 2003, 'Pulitzer Prize-winning rapper from Compton, California.'), ('Portishead', 'Trip-Hop', 'United Kingdom', 1991, 'Pioneers of the trip-hop genre, known for haunting atmospheres.'), ('Tame Impala', 'Psychedelic Rock', 'Australia', 2007, 'Kevin Parker''s psychedelic project blending rock with electronic textures.') [42001-224]
+2026-05-28 23:03:22.705244+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Синтаксическая ошибка в выражении SQL "INSERT INTO artist (name, genre, country, formed_year, bio) SELECT * FROM (VALUES ('Radiohead', 'Alternative Rock', 'United Kingdom', 1985, 'British rock band known for experimental and emotionally complex music.'), ('Daft Punk', 'Electronic', 'France', 1993, 'French electronic duo who shaped modern dance and electronic music.'), ('Kendrick Lamar', 'Hip-Hop', 'United States', 2003, 'Pulitzer Prize-winning rapper from Compton, California.'), ('Portishead', 'Trip-Hop', 'United Kingdom', 1991, 'Pioneers of the trip-hop genre, known for haunting atmospheres.'), ('Tame Impala', 'Psychedelic Rock', 'Australia', 2007, 'Kevin Parker''s psychedelic project blending rock with electronic textures.')[*]"; ожидалось ",, INTERSECT, UNION, EXCEPT, ORDER BY, OFFSET, FETCH, FOR, )"
+Syntax error in SQL statement "INSERT INTO artist (name, genre, country, formed_year, bio) SELECT * FROM (VALUES ('Radiohead', 'Alternative Rock', 'United Kingdom', 1985, 'British rock band known for experimental and emotionally complex music.'), ('Daft Punk', 'Electronic', 'France', 1993, 'French electronic duo who shaped modern dance and electronic music.'), ('Kendrick Lamar', 'Hip-Hop', 'United States', 2003, 'Pulitzer Prize-winning rapper from Compton, California.'), ('Portishead', 'Trip-Hop', 'United Kingdom', 1991, 'Pioneers of the trip-hop genre, known for haunting atmospheres.'), ('Tame Impala', 'Psychedelic Rock', 'Australia', 2007, 'Kevin Parker''s psychedelic project blending rock with electronic textures.')[*]"; expected ",, INTERSECT, UNION, EXCEPT, ORDER BY, OFFSET, FETCH, FOR, )"; SQL statement:
+INSERT INTO artist (name, genre, country, formed_year, bio) SELECT * FROM (VALUES ('Radiohead', 'Alternative Rock', 'United Kingdom', 1985, 'British rock band known for experimental and emotionally complex music.'), ('Daft Punk', 'Electronic', 'France', 1993, 'French electronic duo who shaped modern dance and electronic music.'), ('Kendrick Lamar', 'Hip-Hop', 'United States', 2003, 'Pulitzer Prize-winning rapper from Compton, California.'), ('Portishead', 'Trip-Hop', 'United Kingdom', 1991, 'Pioneers of the trip-hop genre, known for haunting atmospheres.'), ('Tame Impala', 'Psychedelic Rock', 'Australia', 2007, 'Kevin Parker''s psychedelic project blending rock with electronic textures.') [42001-224]
+2026-05-28 23:05:19.181470+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Таблица содержит записи со значением NULL в поле "ID"
+Column "ID" contains null values; SQL statement:
+MERGE INTO artist (name, genre, country, formed_year, bio) KEY(id) VALUES ('Radiohead', 'Alternative Rock', 'United Kingdom', 1985, 'British rock band known for experimental and emotionally complex music.'), ('Daft Punk', 'Electronic', 'France', 1993, 'French electronic duo who shaped modern dance and electronic music.'), ('Kendrick Lamar', 'Hip-Hop', 'United States', 2003, 'Pulitzer Prize-winning rapper from Compton, California.'), ('Portishead', 'Trip-Hop', 'United Kingdom', 1991, 'Pioneers of the trip-hop genre, known for haunting atmospheres.'), ('Tame Impala', 'Psychedelic Rock', 'Australia', 2007, 'Kevin Parker''s psychedelic project blending rock with electronic textures.') [90081-224]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:644)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at org.h2.message.DbException.get(DbException.java:223)
+	at org.h2.message.DbException.get(DbException.java:199)
+	at org.h2.command.dml.Merge.merge(Merge.java:171)
+	at org.h2.command.dml.Merge.update(Merge.java:109)
+	at org.h2.command.dml.DataChangeStatement.update(DataChangeStatement.java:74)
+	at org.h2.command.CommandContainer.update(CommandContainer.java:169)
+	at org.h2.command.Command.executeUpdate(Command.java:256)
+	at org.h2.jdbc.JdbcStatement.executeInternal(JdbcStatement.java:262)
+	at org.h2.jdbc.JdbcStatement.execute(JdbcStatement.java:231)
+	at com.zaxxer.hikari.pool.ProxyStatement.execute(ProxyStatement.java:94)
+	at com.zaxxer.hikari.pool.HikariProxyStatement.execute(HikariProxyStatement.java)
+	at org.springframework.jdbc.datasource.init.ScriptUtils.executeSqlScript(ScriptUtils.java:261)
+	at org.springframework.jdbc.datasource.init.ResourceDatabasePopulator.populate(ResourceDatabasePopulator.java:254)
+	at org.springframework.jdbc.datasource.init.DatabasePopulatorUtils.execute(DatabasePopulatorUtils.java:54)
+	at org.springframework.boot.jdbc.init.DataSourceScriptDatabaseInitializer.runScripts(DataSourceScriptDatabaseInitializer.java:87)
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.runScripts(AbstractScriptDatabaseInitializer.java:146)
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.applyScripts(AbstractScriptDatabaseInitializer.java:108)
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.applyDataScripts(AbstractScriptDatabaseInitializer.java:102)
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.initializeDatabase(AbstractScriptDatabaseInitializer.java:77)
+	at org.springframework.boot.sql.init.AbstractScriptDatabaseInitializer.afterPropertiesSet(AbstractScriptDatabaseInitializer.java:66)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1833)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1782)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:522)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:326)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:324)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:313)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:200)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:975)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:962)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:624)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:754)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:456)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:334)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343)
+	at com.musiccatalogue.MusicCatalogueApplication.main(MusicCatalogueApplication.java:9)
